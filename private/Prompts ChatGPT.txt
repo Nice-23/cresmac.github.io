@@ -1,0 +1,18 @@
+Prompts ChatGPT
+
+PECHE INN
+En 500 mots, fais-moi un rapport de l'évolution des actes de pêche INN dans l'espace maritime de la Communauté économique des états de l'Afrique centrale (CEEAC), leurs causes, la provenance et le pavillon des navires impliqués, l'effet sur le social et l'économie des pays membres de la CEEAC ainsi que les moyens de prévention mis en place.
+Prend comme source les rapports des organismes internationaux, surtout ceux affiliés à l'ONU. Des sources universitaires réputées dans le domaine et crédibles sont aussi à consulter. 
+Enfin, produis-moi un graphe qui donne la statistique de l'évolution de ces actes de 2009 à aujourd'hui. Ce graphe peut être tiré de l'une des sources que tu auras consultées. Marque explicitement l'ensemble de tes sources à la fin du rapport.
+
+POLLUTION MARINE
+En 500 mots, fais-moi un rapport de l'évolution de la pollution marine et ses types dans l'espace maritime de la Communauté économique des états de l'Afrique centrale (CEEAC), leurs causes, la provenance et le pavillon des navires impliqués, l'effet sur le social et la santé publique des pays membres de la CEEAC ainsi que les moyens de prévention mis en place. 
+Prend comme source les rapports des organismes internationaux, surtout ceux affiliés à l'ONU. Des sources universitaires réputées dans le domaine et crédibles sont aussi à consulter. 
+Enfin, produis-moi un graphe qui donne la statistique de l'importance des pollutions par type, de 2009 à aujourd'hui. Ce graphe peut être tiré de l'une des sources que tu auras consultées. Marque explicitement l'ensemble de tes sources à la fin du rapport.
+
+PIRATERIE/BRIGANDAGE
+En 500 mots, fais-moi un rapport de l'évolution des actes de piraterie/brigandage maritime dans l'espace maritime de la Communauté économique des états de l'Afrique centrale (CEEAC), leurs causes, la provenance pirates/brigands, le type de navires victimes, les conséquences sociaux-économiques sur pays membres de la CEEAC ainsi que les moyens de prévention mis en place. Prend comme source les rapports des organismes internationaux, surtout ceux affiliés à l'ONU. Des sources universitaires réputées dans le domaine et crédibles sont aussi à consulter. Enfin, recherche sur les rapports de l'International Maritime Bureau, le graphe qui donne la statistique de l'évolution de ces actes de 2009 à aujourd'hui. Marque explicitement chacune de tes sources à la fin du rapport.
+
+TRAFIC DE DROGUES
+En 500 mots, fais-moi un rapport de l'évolution des des prises de narco trafiquants dans l'espace maritime de la Communauté économique des états de l'Afrique centrale (CEEAC), les types de drogues et produits narco, les principales provenances, les principales destination et la place des états membres de la CEEAC dans ces destinations, les conséquences sanitaires et sociaux-économiques dans les pays membres de la CEEAC ainsi que les moyens de prévention mis en place. Prend comme source les rapports des organismes internationaux, surtout ceux affiliés à l'ONU. Des sources universitaires réputées dans le domaine et crédibles sont aussi à consulter. Enfin, recherche des graphes qui donne la statistique de l'évolution de ces prises de 2009 à aujourd'hui. Marque explicitement chacune de tes sources à la fin du rapport.
+

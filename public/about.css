@@ -1,0 +1,27 @@
+
+.more .hidetext, .more .vision p.hidetext, .more p.hidetext {
+  display: none
+}
+.more a.hidebutton span.moins{
+  display: none;
+}
+.more.read .hidetext, .more p.hidetext{
+  display: block; 
+}
+.more.read a.hidebutton span.moins{
+  display: block;
+}
+.more.read a.hidebutton span.plus{
+  display: none;
+}
+  
+
+.grand-titre-about {
+    background-color: #09637E;
+    color: white;
+    height: 30px;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+    
+

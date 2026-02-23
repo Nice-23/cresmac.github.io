@@ -1,0 +1,28 @@
+.centres-ac {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.centre {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    /*align-items: center;*/
+}
+
+.description-centre {
+    border-top: 2px dashed #09637E;
+    width: 100%;
+}
+
+a.contact {
+    text-decoration: none;
+    font-style: italic;
+    color:navy;
+}
+
+.photo-centre {
+    width: 200px;
+    height: 150px;
+}

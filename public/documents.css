@@ -1,0 +1,32 @@
+.base-legale-cresmac {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.document {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.grand-titre-docmuents {
+    background-color: #09637E;
+    color: white;
+    height: 30px;
+    padding-top: 10px;
+    padding-left: 5px;
+}
+
+.miniature-fichier {
+    width: 150px;
+    height: 200px;
+    border: 1px solid blue
+}
+
+.download-container:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+}

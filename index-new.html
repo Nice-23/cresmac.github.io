@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./main-style.css" />
+    <title>CRESMAC</title>
+    <style>
+        
+        .sticky-actived {
+            /*background-color: #fff; /* Fond blanc */
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Ombre */
+            /*padding: 10px 0; /* Réduction de taille */
+            padding: 0;
+            background-image: url('./assets/Images/cresmac_logo.png'); /* Ajout d'image */
+            background-repeat: no-repeat;
+            background-position: 100px; 
+            background-size: contain;
+            height: 60px;
+            transition: height 2s;
+            
+        }
+
+        p.lead {
+            text-align: justify;
+        }
+        .caption-photo-dir {
+            text-align: center;
+            font-size: 0.8rem;
+            font-style: italic;
+        }
+
+        #menaces-secmar {
+            position: relative;
+        }
+
+        #featured-3 {
+            
+            background-color: rgba(238, 11, 11, 0.1);
+        }
+        .modular-window {
+            display: none; 
+            position: absolute;
+            background-color: rgba(0, 0, 0, 0.5);
+            left: 0; 
+            top: 0; 
+            width: 100%; 
+            height: 100%;
+            z-index: 1000; 
+        }
+        .mw-container {
+            background-color: white;
+            margin: 5% auto; 
+            padding: 20px;
+            width: 80%; 
+            border-radius: 5px;
+        }
+        .mw-subcontainer {
+            display: flex;
+            gap: 2px;
+        }
+        .close-mw {         
+            padding: 0px 0px 5px auto;
+            margin-bottom: 20px;
+        }
+        .btn-close {
+            float: right;
+            background-color: red;
+            color: yellow;
+            width: 20px;
+            height: 20px;
+            margin: 0;
+        }
+        .mw-text, .mw-stat-graph {
+            padding: 20px;
+            margin-top: 50px;
+            text-align: justify;
+            
+        }
+        .mw-stat-graph {
+            width: 40%;
+            font-style: italic;
+        }
+        .mw-stat-graph img {
+            width: 350px;
+            margin-bottom: 10px;
+        }
+
+        .show-modular {
+            display: block;     
+            
+
+        }
+        .lire-plus {
+            cursor: pointer;
+            font-style: italic;
+            color: blue;
+        }
+
+        #partnership {
+            margin: 0 100px;
+            background-color: white;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <div id="header">
+        <div id="entete">
+            <div id="contact-address">
+                <a href="https://maps.google.com" target="_blank"><i class="fas fa-map-marker-alt"></i>Evêché 111, Avenue François Charles, 867 Pointe-Noire, République du Congo  |</a>
+                <a href="tel:+242055305980"><i class="fas fa-phone"></i>Tél: +242 05 530 59 80  |</a>
+                <a href="mailto:info@cresmac.org"><i class="fas fa-envelope"></i>Email: info@cresmac.org</a>
+            </div>
+            <div id="social-media">
+                <div><a href="#"><img src="./assets/Images/thumbnails/linkedin.svg" alt="LinkedInlogo" height="15" /></a></div>
+                <div><a href="#"><img src="./assets/Images/thumbnails/twitter-x.svg" alt="twitter-x logo" height="15" /></a></div>
+                <div><a href="#"><img src="./assets/Images/thumbnails/youtube.svg" alt="youtube logo" height="20" /></a></div>
+            </div>
+        </div>
+        
+        <div id="baniere-logo">
+            <img src="./assets/Images/cresmac_logo.png" alt="CRESMAC logo" />
+            <div class="nom-centre"><h1>Centre Régional de Sécurité Maritime de l'Afrique Centrale (CRESMAC)</h1></div>
+            <div class="carte-pays-ceeac" style="z-index:3000;"><img src="./assets/Images/ceeac-pays-carte.png" alt="carte des pays de la ceeac"  /></div>
+        </div>        
+    </div>
+
+    <!-- STARTING NAVIGATION MENU -->
+
+    <div id="nav" class="navbar py-0">
+        <div class="main-menu"><a href="#" class="active">Accueil</a></div>
+        <div class="main-menu"><a href="./public/about.html">À propos</a></div>
+        <div class="main-menu"><a href="./public/publications.html">Publications</a></div>
+        <div class="main-menu"><a href="./public/incidents.html">Incidents</a></div>
+        <div class="main-menu"><a href="./public/documents.html">Documents</a></div>
+        <div class="main-menu"><a href="./public/contacter.html">Contact</a></div>            
+    </div>
+    
+    
+    <!-- Slideshow container -->
+
+    <div class="container col-xxl-12 px-2 py-3"> 
+        <div class="row flex-lg-row-reverse align-items-center g-5 pt-5 pb-1"> 
+            <div class="col-4"> 
+                <img src="./assets/Images/DIR_CRESMAC.jpg" class="d-block mx-lg-auto img-fluid rounded-1" alt="Bootstrap Themes" width="700" height="500" loading="lazy"> 
+                <div class="caption-photo-dir">Directeur du CRESMAC, M. <strong>Pierre MIDIANZOU</strong></div>
+            </div> <div class="col-8"> 
+                <h3 class="display-5 fw-bold text-body-emphasis lh-1 mb-3 fs-4">Mot du Directeur</h3> 
+                <p class="lead fs-5">
+                    Bienvenue sur le site officiel du Centre Régional de Sécurité Maritime de l'Afrique Centrale (CRESMAC)! <br /> 
+                    Le CRESMAC est une institution spécialisée de la Communauté Économique des États de l'Afrique Centrale (CEEAC) créée en 2009 pour renforcer la sécurité  et la sûreté maritimes dans la région. Notre mission est de coordonner les efforts des États membres pour parvenir à la maîtrise de l'espace maritime de l'Afrique Centrale  en combattant les menaces telles que la piraterie, le trafic illicite et les catastrophes environnementales. <br /> 
+                    À travers ce site, nous souhaitons vous informer sur nos activités, nos initiatives et nos partenariats. Nous espérons que vous trouverez ici des ressources utiles et que vous partagerez notre engagement envers la sécurité maritime en Afrique Centrale. <br /> 
+                </p> 
+            </div> 
+        </div> 
+    </div>
+    <!-- 
+    <div id="slideshow-container">
+        <div class="photo-dir-cresmac">
+            <img src="./assets/Images/DIR_CRESMAC.jpg" alt="Photo du Directeur du CRESMAC" />
+            <div class="caption-photo-dir">Directeur du CRESMAC, M. <strong>Pierre MIDIANZOU</strong></div>
+        </div>
+        <div class="containeur-mot-directeur">
+            <div class="titre-mot-du-directeur"><h3>Mot du Directeur</h3></div>
+            <div class="mot-du-directeur">
+                <p>
+                    Bienvenue sur le site officiel du Centre Régional de Sécurité Maritime de l'Afrique Centrale (CRESMAC)! <br /> <br />
+                    Le CRESMAC est une institution spécialisée de la Communauté Économique des États de l'Afrique Centrale (CEEAC) créée en 2009 pour renforcer la sécurité maritime et la sûreté dans la région. Notre mission est de coordonner les efforts des États membres pour parvenir à la maîtrise de l'espace maritime de l'Afrique Centrale  en combattant les menaces maritimes telles que la piraterie, le trafic illicite et les catastrophes environnementales. <br /> <br />
+                    À travers ce site, nous souhaitons vous informer sur nos activités, nos initiatives et nos partenariats. Nous espérons que vous trouverez ici des ressources utiles et que vous partagerez notre engagement envers la sécurité maritime en Afrique Centrale. <br /> <br />
+                </p>
+            </div>
+            
+        </div>
+    </div>
+
+   -->
+
+    <!-- STARTING CONTENT PANE-->
+    <hr/>
+    <div id="main-content" style="margin-top:0;">
+        <div id="main-page-content-new"> 
+            <div id="menaces-secmar">
+                <div class="container px-4 py-5" id="featured-3"> 
+                    <h2 class="pb-2 border-bottom">Menaces à la sécurité et sûreté maritimes dans le golfe de Guinée</h2> 
+                    <div class="row g-4 py-5 row-cols-1 row-cols-lg-3"> 
+                        <div class="feature col"> 
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3">                                   
+                                <img src="./assets/Images/thumbnails/iuu-fishing.png" alt="iuu fishing" class="bi" width="80" height="50" aria-hidden="true"/>                                
+                            </div> 
+                            <h3 class="fs-4 text-body-emphasis">Pêche INN</h3> 
+                            <p>La pêche illégale, non déclarée et non réglementée (INN) reste une menace majeure pour la durabilité des ressources...</p> 
+                            <span class="open-modular-window lire-plus mw-iuufishing">En savoir plus</span>
+
+                            <div class="modular-window mw-iuufishing">                                
+                                <div class="mw-container iuuf-cont">
+                                    <div  class="close-mw">
+                                        <button class="btn-close mw-iuufishing">&times;</button>
+                                    </div>
+                                    <div class="mw-subcontainer">
+                                        <div class="mw-text">
+                                            <h1 class="mw-title">Pêche INN</h1>
+                                            <p>
+                                                La pêche illégale, non déclarée et non réglementée (INN) reste une menace majeure pour la durabilité des ressources halieutiques et la sécurité alimentaire dans les États côtiers de l’Afrique centrale. <br/>
+                                                Depuis 2009, les estimations globales montrent que la pêche INN représente jusqu’à 20-30 % des captures mondiales, et des millions de tonnes de poissons sont ainsi pêchés sans compte rendu officiel chaque année. Des indices tels que l’IUU Fishing Risk Index montrent une vulnérabilité persistante dans cette région du Golfe de Guinée Atlantique, avec des scores modérés à élevés pour des pays comme le Cameroun (score ~2,36 en 2025), la République du Congo (~2,31) et le Gabon (~2,02) : plus le score est élevé, plus le risque de pêche INN est important. <br />
+                                                Les navires impliqués dans ces activités sont souvent immatriculés à l’étranger. Au niveau mondial, d’importantes flottes commerciales – notamment asiatiques, européennes, ou encore moyen-orientales – ont été identifiées comme impliquées dans des pratiques INN.<br/>
+                                                Les pertes de revenu pour les États côtiers et les pêcheurs légaux sont considérables, du fait de la baisse des ressources halieutiques et des recettes fiscales non perçues.<br/>
+                                                Les pêcheurs artisanaux, souvent faibles économiquement, subissent la concurrence déloyale, ce qui entraîne perte de revenus, augmentation du chômage, et parfois migration instructurée vers l’étranger en quête d’opportunités.<br/>
+                                                La surexploitation des stocks menace la sécurité alimentaire des populations côtières qui dépendent du poisson comme principale source de protéines.<br/>
+                                            </p>
+                                            
+                                        </div>
+                                        <div class="mw-stat-graph">
+                                            <img src="./assets/Images/thumbnails/graphe-INN.png" alt="graphe pêche INN" />
+                                            <p>Remarque : en l’absence de données quantitatives complètes de volumes de captures INN spécifiques à chaque pays CEEAC pour chaque année, le graphe ci-dessus illustre l’évolution indicative basée sur les scores d’exposition et de vulnérabilité fournis par l’IUU Fishing Risk Index (2019–2025). Ces scores reflètent l’évolution générale du risque d’actes de pêche INN dans la région.</p>
+                                            <h5>Sources</h5>
+                                            <ul style="font-size: 0.8rem;">
+                                                <li>FAO: Illegal, unreported and unregulated fishing, site FAO/ONU</li>
+                                                <li>IUU Fishing Risk Index 2025 (données pays).</li>
+                                                <li>Accord sur les mesures d’État du port (PSMA) – FAO.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div> 
+                        <div class="feature col"> 
+                            <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                <img src="./assets/Images/thumbnails/marpol.webp.png" alt="maritime pollution" class="bi" width="80" height="50" aria-hidden="true" /> 
+                            </div> 
+                            <h3 class="fs-4 text-body-emphasis">Pollution marine</h3> 
+                            <p>Le golfe de Guinée, l’une des zones maritimes les plus actives au monde pour le transport d’hydrocarbures et le trafic maritime international...</p> 
+                            <span class="open-modular-window lire-plus mw-pollution">En savoir plus</span>
+
+                            <div class="modular-window mw-pollution">                                
+                                <div class="mw-container ">
+                                    <div  class="close-mw">
+                                        <button class="btn-close mw-pollution">&times;</button>
+                                    </div>
+                                    <div class="mw-subcontainer">
+                                        <div class="mw-text">
+                                            <h1 class="mw-title">Pollution marine</h1>
+                                            <p>
+                                                L’espace maritime de la CEEAC s’inscrit dans l’écosystème du golfe de Guinée, l’une des zones maritimes les plus actives au monde pour le transport d’hydrocarbures et le trafic maritime international. Cette forte activité explique que la pollution marine y soit devenue une menace structurelle pour l’environnement, la santé publique et la stabilité socio-économique régionale.<br/>
+                                                Depuis 2009, la tendance régionale suit celle mondiale : augmentation progressive liée à l’urbanisation côtière, à l’industrialisation pétrolière et à la croissance du trafic maritime. Les pollutions dominantes sont : a) Pollution d’origine terrestre (majoritaire): environ 80% de la pollution marine provient du continent : eaux usées, plastiques, métaux lourds et nutriments agricoles. b) Pollution par hydrocarbures: déversements accidentels, rejets de ballast et activités pétrolières offshore (nombreuses dans la région). c) Déchets marins et plastiques: microplastiques et filets abandonnés provenant de la pêche et du commerce maritime. d) Pollution chimique et biologique: engrais, pesticides et bactéries issus du ruissellement urbain provoquant eutrophisation et zones mortes.<br/>
+                                                Les produits marins issus d’eaux contaminées contiennent jusqu’à dix fois plus de polluants, augmentant les risques de maladies digestives, cancers et intoxications alimentaires.<br/>
+                                                Les communautés côtières dépendantes de la pêche subissent : baisse des captures, perte de revenus et insécurité alimentaire.<br/>
+
+                                                Les écosystèmes marins du Gabon et du Congo abritent des espèces essentielles à la subsistance de centaines de milliers de personnes, aujourd’hui menacées.<br/>
+                                            </p>
+                                        </div>
+                                        <div class="mw-stat-graph">
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/piracy.png" alt="piracy & armed robbery" class="bi" width="80" height="50" aria-hidden="true" />  
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Piraterie/Brigandage</h3> 
+                                <p>Les Nations Unies signalent une escalade continue jusqu’au début des années 2020, avec enlèvements contre rançon et détournements de navires...</p> 
+                                <span class="open-modular-window lire-plus mw-piracy">En savoir plus</span>
+
+                                <div class="modular-window mw-piracy">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-piracy">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Piraterie/Brigandage</h1>
+                                                <p>
+                                                    A la fin des années 2000, l’espace maritime du golfe de Guinée — qui englobe la zone CEEAC — est devenu l’épicentre mondial de la piraterie. Les Nations Unies signalent une escalade continue jusqu’au début des années 2020, avec enlèvements contre rançon et détournements de navires. Le pic est atteint vers 2020-2021 : 81 incidents en 2020 dans le golfe de Guinée, région responsable de la majorité mondiale des kidnappings de marins. Depuis 2022, une baisse progressive est observée grâce aux mesures régionales : 35 incidents (2021), 19 (2022), 22 (2023) et 18 (2024). Cependant, la menace persiste : en 2025 encore, 15 incidents sont recensés sur neuf mois.<br/>
+                                                    Les rapports du Bureau des Nations Unies contre la drogue et le crime (UNODC) et d’analystes universitaires identifient plusieurs facteurs structurels : a) Socio-économiques - pauvreté littorale et chômage des pêcheurs et inégalités liées à l’exploitation pétrolière; b) Institutionnels - faibles capacités navales; c) Criminels: réseaux organisés transnationaux, bunkering (vol de pétrole) et rançons.<br/>
+                                                    Les pirates proviennent majoritairement de zones côtières pétrolières instables (delta du Niger et côtes voisines), puis opèrent dans toute la région CEEAC. Leur mode opératoire : i) groupes armés embarqués depuis vedettes rapides; ii) attaques loin des côtes (haute mer); iii) Ils disposent souvent de complicités portuaires et politiques.<br/>
+                                                    Les rapports IMB montrent des cibles récurrentes : pétroliers et navires de soutien offshore, vraquiers et cargos, parfois navires de pêche. <br/>
+                                                    Les impacts sont majeurs pour les États CEEAC : A) Économie: pertes régionales ≈ 1,94 milliard $/an; baisse du trafic portuaire; désinvestissement international; B) Social: insécurité des pêcheurs, hausse des prix alimentaires, chômage côtier. La piraterie freine directement le développement maritime régional.<br/>
+                                                    
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                <img src="./assets/Images/thumbnails/mw-piracy.png" alt="graphe pêche INN" />
+                                                <p>Remarque : Données clés IMB : 81 (2020), 35 (2021), 19 (2022), 22 (2023), 18 (2024), 15 en 2025 (9 mois).</p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>ICC International Maritime Bureau reports</li>
+                                                    <li>Conseil de sécurité ONU</li>
+                                                    <li>UNODC – Maritime Crime and Piracy</li>
+                                                    <li>UNOCA – résolution 2039 et coûts</li>
+                                                </ul>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/drug-trafficking.png" alt="maritime pollution" class="bi" width="80" height="50" aria-hidden="true" /> 
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Trafic de drogues</h3> 
+                                <p>La CEEAC sert principalement de zone de stockage, de plateforme de conteneurisation et parfois de marché secondaire...</p> 
+                                <span class="open-modular-window lire-plus mw-drug">En savoir plus</span>
+
+                                <div class="modular-window mw-drug">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-drug">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Trafic de drogue</h1>
+                                                <p>
+                                                    Les rapports de l’Office des Nations unies contre la drogue et le crime (ONUDC) montrent qu’entre 2009 et le milieu des années 2010, l’Afrique centrale et le golfe de Guinée étaient surtout des zones de transit secondaire pour la cocaïne sud-américaine. À partir de 2016-2019, la région devient progressivement un hub logistique maritime majeur reliant l’Amérique latine à l’Europe.<br/>
+                                                    Depuis 2020, les saisies augmentent fortement : la hausse de la production de cocaïne en Amérique du Sud et la pression policière sur les routes directes ont déplacé les flux vers l’Atlantique africain. Les cargaisons sont souvent transbordées en mer dans le golfe de Guinée vers de petits bateaux rapides avant leur reconditionnement dans les ports régionaux.<br/>
+                                                    Selon les rapports mondiaux sur les drogues, les principaux types sont : a) Cocaïne : principale drogue maritime (route Amérique du Sud → Europe); b) Cannabis résine : flux régionaux africains; b) Opioïdes pharmaceutiques (tramadol) : diffusion croissante en Afrique; d) Amphétamines et méthamphétamine : part croissante mondiale. <br/>
+                                                    Origine principale : Brésil, Colombie, Guyana, Suriname<br/>
+                                                    Destinations : Europe occidentale (marché prioritaire), Afrique du Nord via le Sahel (Consommation locale croissante)<br/>
+                                                    La CEEAC sert donc principalement de zone de stockage, de plateforme de conteneurisation et parfois de marché secondaire.<br/>
+                                                    L’ONUDC et le Global Initiative indiquent comme principaux groupes criminels impliqués: i) cartels latino-américains (ex : PCC brésilien); b) mafias européennes (‘Ndrangheta, Balkans occidentaux); c) réseaux africains locaux facilitant logistique et corruption.<br/>
+                                                    Les conséquences régionales sont: A) Santé publique: augmentation consommation locale (crack, opioïdes), addictions chez jeunes et travailleurs, propagation VIH et troubles psychiatriques (études universitaires africaines); B) Socio-économie: corruption institutionnelle, financement groupes armés et fragilisation gouvernance maritime.
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                <img src="./assets/Images/thumbnails/graphe-drogues.png" alt="statistique trafic de drogue" />
+                                                <p> </p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>ONUDC — World Drug Report 2016, 2023, 2025</li>
+                                                    <li>Global Initiative Against Transnational Organized Crime (2025)</li>
+                                                    <li>Nations unies — contributions océans et criminalité maritime</li>
+                                                    <li>DCAF Maritime Security in Gulf of Guinea</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/arm_trafficking.svg" alt="arm trafficking" class="bi" width="80" height="50" aria-hidden="true" />  
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Trafic d'armes de petit calibre</h3> 
+                                <p>Les flux passent d’abord par les frontières terrestres puis rejoignent la mer via ports secondaires et pêche artisanale...</p> 
+                                <span class="open-modular-window lire-plus mw-arms">En savoir plus</span>
+
+                                <div class="modular-window mw-arms">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-arms">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Trafic d'armes de petit calibre</h1>
+                                                <p>
+                                                    Dans le golfe de Guinée et la façade maritime d’Afrique centrale, le trafic d’armes légères et de petit calibre (ALPC) a évolué en trois phases:<br/>
+
+                                                    2009-2014 : résidus post-conflits et transferts opportunistes. Les rapports de l’ONU indiquent que la diffusion d’armes provient largement des stocks issus des guerres civiles régionales (Libye, RDC, RCA). Les flux passent d’abord par les frontières terrestres puis rejoignent la mer via ports secondaires et pêche artisanale. L’ONUDC souligne que la majorité des armes saisies sont fabriquées hors du pays de découverte, preuve d’un trafic transnational structuré.<br/>
+
+                                                    2015-2019 : convergence criminalité organisée – terrorisme – piraterie. Le trafic maritime devient un facilitateur des économies criminelles : enlèvements, drogues et exploitation minière illégale. Les armes circulent entre groupes armés et réseaux criminels, renforçant l’instabilité régionale.<br/>
+
+                                                    2020-2024 : réseaux hybrides et logistique maritime accrue. Les opérations INTERPOL montrent des saisies importantes et démantèlement de réseaux multinationaux : 480 armes et 6 000 pièces lors d’une seule opération régionale, révélant un trafic plus professionnalisé et fragmenté.<br/>Selon l’étude mondiale de l’ONUDC, les principales armes trafiquées sont : 1) Pistolets (part importante en Afrique); 2) Fusils d’assaut type AK; 3) Fusils de chasse; 4) Mitraillettes; 5) Munitions et pièces détachées. Les armes longues dominent les zones rurales et groupes armés, tandis que les pistolets dominent en criminalité urbaine.<br/>
+                                                    Principales provenances: a) Stocks militaires détournés (post-conflits régionaux); b) Sahel et Libye; c) Marchés internationaux illicites; d) Armes légalement importées puis réintroduites dans le marché noirLes armes proviennent souvent d’un autre pays que celui de saisie et transitent par plusieurs États avant la mer.<br/>
+                                                    Destinations principales: a) Groupes armés (RCA, Est RDC); b) Criminalité maritime (golfe de Guinée); c) Banditisme urbain et milices communautaires<br/>
+                                                    Les États CEEAC sont donc zones de transit et d’usage, mais rarement marchés finaux exclusifs.<br/>
+                                                    Les impacts sont majeurs : i) Intensification des conflits locaux; ii) Hausse enlèvements, piraterie et terrorisme; iii) Déplacements massifs de populations; iv) Affaiblissement de l’autorité étatique. L’ONU note que le trafic d’armes alimente directement la violence organisée et les économies criminelles régionales. A) Socialement : militarisation des communautés, défiance envers l’État, recrutement facilité des jeunes; B) Politiquement : fragilisation de la gouvernance, corruption portuaire et douanière,                                           
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                <img src="./assets/Images/thumbnails/graphe-armes.png" alt="statistique trafic armes" />
+                                                <p> </p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>ONUDC — Global Study on Firearms Trafficking 2020</li>
+                                                    <li>ENACT / INTERPOL — Firearms trafficking in Central and Western Africa</li>
+                                                    <li>INTERPOL — Opération Trigger VIII</li>
+                                                    <li>ONU — rapports région Sahel et criminalité transnationale</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/sar.webp.png" alt="search & rescue" class="bi" width="80" height="50" aria-hidden="true" />  
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Accidents de navigation</h3> 
+                                <p>La majorité des accidents survient dans le transport domestique côtier plutôt qu’en navigation océanique...
+                                </p> 
+                                <span class="open-modular-window lire-plus mw-sar">En savoir plus</span>
+
+                                <div class="modular-window mw-sar">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-sar">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Accidents en mer</h1>
+                                                <p>
+                                                    L’Afrique concentre aujourd’hui une part disproportionnée des accidents mortels maritimes. La majorité des accidents survient dans le transport domestique côtier plutôt qu’en navigation océanique.<br/>
+
+                                                    Le Golfe de Guinée demeure une zone maritime critique cumulant plusieurs risques sécuritaires. Les rapports OMI indiquent que les pays développés réduisent les accidents grâce à : a) AIS obligatoire; b) inspections portuaires strictes; c) certification équipage. En Afrique centrale au contraire : i) surcharge chronique; ii) vétusté des bateaux; iii) absence de réglementation; iv) formation insuffisante équipage, sont parmi les causes des accidents récurrents dans les eaux continentales.
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                <img src="./assets/Images/thumbnails/graphe-sar-1.png" alt="statistique accidents maritimes" />
+                                                <img src="./assets/Images/thumbnails/graphe-sar-2.png" alt="statistique accidents maritimes" />
+                                                <p> </p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>OMI – Sécurité maritime Afrique de l’Ouest et du Centre</li>
+                                                    <li>Nations Unies – sécurité maritime Golfe de Guinée</li>
+                                                    <li>NOWAS – Piraterie et sécurité maritime régionale</li>
+                                                    <li>Inmarsat Future of Maritime Safety Report (via Agence Ecofin)</li>
+                                                </ul>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/illigal-immigration.png" alt="illegal immigration" class="bi" width="80" height="50" aria-hidden="true" /> 
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Immigration clandestine</h3> 
+                                <p>Plus de 20 537 migrants sont morts ou disparus en mer depuis 2016 selon les données de sauvetage maritime...</p> 
+                                <span class="open-modular-window lire-plus mw-immigration">En savoir plus</span>
+
+                                <div class="modular-window mw-immigration">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-immigration">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Immigration clandestine</h1>
+                                                <p>
+                                                    Depuis la fin des années 2000, l’espace maritime de la façade atlantique d’Afrique centrale s’est progressivement intégré aux routes migratoires mixtes Afrique de l’Ouest – Afrique du Nord – Europe. Les rapports de l’Organisation internationale pour les migrations (OIM) montrent que « des dizaines de milliers de migrants d’Afrique occidentale et centrale entreprennent chaque année des traversées irrégulières risquées » vers l’Europe par mer ou via le Sahara puis la Méditerranée.<br/>
+                                                    Entre 2009 et 2014, la migration clandestine maritime depuis l’Afrique centrale restait marginale et principalement côtière (cabotage artisanal). À partir de 2014, la crise libyenne et l’essor des routes atlantiques vers les Canaries ont transformé la zone en espace de transit secondaire.
+                                                    Depuis 2019, la pression migratoire augmente : la hausse des décès mondiaux de migrants depuis cinq ans confirme une intensification globale des traversées irrégulières.
+                                                    En 2024, au moins 8 938 migrants sont morts sur les routes migratoires, dont plus de 2 200 en Afrique.
+                                                    Ainsi, l’espace maritime CEEAC est aujourd’hui : a) une zone de départ locale (pêcheurs et jeunes urbains côtiers); b) une zone de transit vers l’Afrique de l’Ouest; c) une zone logistique criminelle (embarquement discret).<br/>
+                                                    Les rapports ONU/OIM identifient quatre facteurs majeurs : A) Économiques : chômage urbain massif, dépendance aux économies extractives, chute des revenus halieutiques; B) Sécuritaires : conflits régionaux (RCA, Est RDC), criminalité maritime; C) Climatiques : érosion côtière, baisse des ressources halieutiques; D) Politiques : gouvernance fragile et mobilité régionale facilitée,                                               
+                                                    Les conséquences socio-économiques sont: i) Dans les pays de départ : perte de main-d’œuvre jeune, déséquilibre démographique côtier, économie informelle maritime; ii) Dans les pays de destination : pression sur l’asile et services sociaux, tensions politiques, coûts de sauvetage en mer.<br/>
+                                                    Plus de 20 537 migrants sont morts ou disparus en mer depuis 2016 selon les données de sauvetage maritime.                                                
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                 
+                                                <img src="./assets/Images/thumbnails/#" alt="statistique accidents maritimes" />
+                                                <p> </p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>World Migration Report 2024</li>
+                                                    <li>NU / OIM – décès migratoires 2024</li>
+                                                    <li>UNHCR/OIM – Regional Migration Report West & Central Africa</li>
+                                                    <li>Hoffmann Pham & Komiyama – migration & smuggling strategies</li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/human-trafficking.png" alt="human trafficking" class="bi" width="80" height="50" aria-hidden="true" /> 
+ 
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Trafic & Traite des êtres humains</h3> 
+                                <p>la traite d’êtres humains a évolué d’un phénomène localisé (enfants pêcheurs, domesticité, exploitation sexuelle côtière) vers un segment du crime organisé transnational maritime...</p> 
+                                <span class="open-modular-window lire-plus mw-humtraf">En savoir plus</span>
+
+                                <div class="modular-window mw-humtraf">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-humtraf">&times;</button>
+                                        </div>
+                                        <div class="mw-subcontainer">
+                                            <div class="mw-text">
+                                                <h1 class="mw-title">Trafic / Traite d'êtres humains</h1>
+                                                <p>
+                                                    Dans la façade maritime d’Afrique centrale (golfe de Guinée – zone CEEAC), la traite d’êtres humains a évolué d’un phénomène localisé (enfants pêcheurs, domesticité, exploitation sexuelle côtière) vers un segment du crime organisé transnational maritime relié aux routes migratoires africaines.
+                                                    Les rapports de l’Office des Nations Unies contre la drogue et le crime (ONUDC) indiquent qu’après une baisse liée au COVID-19, le nombre de victimes détectées est reparti à la hausse, avec +25 % entre 2019 et 2022.<br/>
+                                                    L’Afrique subsaharienne — dont l’Afrique centrale — enregistre une augmentation marquée des victimes mineures et du travail forcé, phénomène aggravé par la pauvreté, les conflits et le climat. 
+                                                    Historiquement, la zone maritime CEEAC est passée : a) 2009-2013 : traite domestique côtière et pêche artisanale forcée; b) 2014-2019 : intégration aux routes du golfe de Guinée vers l’Afrique de l’Ouest; c) 2020-2025 : réseaux transnationaux mêlant migration irrégulière, prostitution et travail forcé.<br/>
+                                                    Les facteurs structurels identifiés par l’ONU sont : i) Socio-économiques: pauvreté chronique, chômage des jeunes, économies informelles portuaires; ii) Sécuritaires: conflits (RCA, Est RDC), déplacement interne de populations; iii) Climatiques: dégradation des zones halieutiques, vulnérabilité des communautés côtières; iv) Sociétaux: manque d’éducation et d’information des victimes potentielles.                                                 
+                                                    Les conséquences sécuritaires et socio-économiques en sont: A) Sécuritaires: financement de groupes criminels, corruption portuaire, convergence avec piraterie et migration clandestine; B) Sociales: traumatismes psychologiques graves, exploitation sexuelle et travail forcé, enfants particulièrement touchés; C) Économiques: perte de capital humain, informalisation des économies portuaires, criminalisation des communautés côtières.          
+                                                </p>
+                                            </div>
+                                            <div class="mw-stat-graph">
+                                                <img src="./assets/Images/thumbnails/#" alt="statistique accidents maritimes" />
+                                                <p> </p>
+                                                <h5>Sources</h5>
+                                                <ul style="font-size: 0.8rem;">
+                                                    <li>UNRIC: augmentation de 25 % des victimes</li>
+                                                    <li>ONUDC - Global Report on Trafficking in Persons 2018, 2020, 2024</li>
+                                                    <li>ONU Genève – hausse liée pauvreté/conflits/climat</li>
+                                                    <li>Agence Fides / Union africaine – vulnérabilité des populations</li>
+                                                </ul>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div> 
+                            <div class="feature col"> 
+                                <div class="feature-icon d-inline-flex align-items-center justify-content-center text-bg-primary bg-light fs-2 mb-3"> 
+                                    <img src="./assets/Images/thumbnails/blanchiment-capitauxj.png" alt="money lunddering" class="bi" width="80" height="50" aria-hidden="true" /> 
+                                </div> 
+                                <h3 class="fs-4 text-body-emphasis">Blanchiment de capitaux</h3> 
+                                <p>l’intensification des flux illicites (drogues, piraterie, pétrole volé, pêche INN et traite humaine) a généré d’importantes liquidités nécessitant leur intégration dans les circuits financiers légaux...</p> 
+                                <span class="open-modular-window lire-plus mw-money">En savoir plus</span>
+
+                                <div class="modular-window mw-iuufishing mw-money">                                
+                                    <div class="mw-container">
+                                        <div  class="close-mw">
+                                            <button class="btn-close mw-money">&times;</button>
+                                        </div>
+                                            <div class="mw-subcontainer">
+                                                <div class="mw-text">
+                                                    <h1 class="mw-title">Blanchiment de capitaux</h1>
+                                                    <p>
+                                                        Depuis la fin des années 2000, l’espace maritime du golfe de Guinée — couvrant les États membres de la Communauté économique des États de l’Afrique centrale (CEEAC) — s’est progressivement transformé en plateforme majeure de blanchiment des capitaux liés aux économies criminelles transnationales. Les analyses de l’Office des Nations Unies contre la drogue et le crime (ONUDC) indiquent que l’intensification des flux illicites (drogues, piraterie, pétrole volé, pêche INN et traite humaine) a généré d’importantes liquidités nécessitant leur intégration dans les circuits financiers légaux.<br/>
+                                                        Entre 2009 et 2014, le blanchiment reposait principalement sur les revenus de la piraterie pétrolière et du trafic de cocaïne transitant vers l’Europe. À partir de 2015, les réseaux ont évolué vers des structures financières plus sophistiquées : sociétés écrans maritimes, affrètement fictif de navires, fraude documentaire portuaire et transferts électroniques fractionnés (“smurfing”). Les rapports régionaux soulignent une croissance des flux financiers illicites parallèlement à la criminalité maritime organisée.
+
+                                                        Depuis 2020, la numérisation financière, l’essor du mobile banking africain et la corruption portuaire ont facilité le recyclage rapide des revenus criminels, tandis que les sanctions internationales ont déplacé une partie des opérations vers des juridictions offshore.<br/>
+                                                        Les méthodes dominantes incluent : a) Falsification de cargaisons (pétrole, bois, minerais); b) Surfacturation portuaire et assurance maritime fictive; c) Sociétés offshore propriétaires de navires; d) Transferts électroniques fractionnés; e) Investissements immobiliers et logistiques portuaires.
+                                                        Sources principales des capitaux : i) piraterie pétrolière (Nigeria–Cameroun–Gabon); ii) trafics de drogues d’Amérique latine transitant par l’Afrique centrale; iii) exploitation illégale des ressources naturelles.<br/>
+
+                                                        Destinations financières privilégiées : i) Caraïbes (îles Vierges britanniques); ii) Émirats arabes unis; iii) Chypre et Malte; iv) Hong Kong et Singapour.
+
+                                                        Ces flux suivent généralement une route maritime → port régional → société écran → banque offshore.
+                                                        Les effets observés dans la CEEAC sont : 1) affaiblissement fiscal et pertes budgétaires; 2) corruption administrative systémique; 3) financement de groupes armés; 4) inflation immobilière urbaine; 5) perte de confiance dans les institutions publiques.
+
+                                                        Selon l’ONUDC, la criminalité organisée menace directement la gouvernance et le développement régional.
+                                                    </p>
+                                                </div>
+                                                <div class="mw-stat-graph">
+                                                    <img src="./assets/Images/thumbnails/#" alt="statistique accidents maritimes" />
+                                                    <p> </p>
+                                                    <h5>Sources</h5>
+                                                    <ul style="font-size: 0.8rem;">
+                                                        <li>ONUDC - stratégies régionales contre criminalité organisée maritime</li>
+                                                        <li>GAFI/GABAC - cadre régional anti-blanchiment et coopération</li>
+                                                        <li>GIABA/Typologies - flux financiers illicites liés à la criminalité maritime</li>
+                                                        <li>ONUDC - Criminalité transnationale organisée en Afrique (évaluation des menaces)</li>
+                                                    </ul>
+                                                </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div> 
+                    </div>
+                </div>
+            </div>
+            <div class="pilier-strat">
+                <div class="container px-4 py-5" id="icon-grid"> 
+                    <h2 class="pb-2 border-bottom">Piliers de la Stratégie de sécurité et sûreté maitimes en Afrique centrale</h2> 
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-3 g-4 py-5"> 
+                        <div class="col d-flex align-items-start">                             
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-share-fill" viewBox="0 0 16 16">
+                                <path d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5"/>
+                            </svg>                                
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Partage de l'information</h3> 
+                                <p>La connaissance (MSA) et la compréhension (MDA) de la <strong>situation maritime communautaire</strong> du golfe de Guinée reposent sur le partage de l'information entre centres SECMAR nationaux et multinationaux.</p> 
+                            </div> 
+                        </div> 
+                        <div class="col d-flex align-items-start"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-clipboard2-check-fill" viewBox="0 0 16 16">
+                                <path d="M10 .5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5.5.5 0 0 1-.5.5.5.5 0 0 0-.5.5V2a.5.5 0 0 0 .5.5h5A.5.5 0 0 0 11 2v-.5a.5.5 0 0 0-.5-.5.5.5 0 0 1-.5-.5"/>
+                                <path d="M4.085 1H3.5A1.5 1.5 0 0 0 2 2.5v12A1.5 1.5 0 0 0 3.5 16h9a1.5 1.5 0 0 0 1.5-1.5v-12A1.5 1.5 0 0 0 12.5 1h-.585q.084.236.085.5V2a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 4 2v-.5q.001-.264.085-.5m6.769 6.854-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 1 1 .708-.708L7.5 9.793l2.646-2.647a.5.5 0 0 1 .708.708"/>
+                            </svg> 
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Harmonisation de l'action des Etats en mer</h3> 
+                                <p>Grâce à des procédures opérationnelles standardisées et des législations rapprochées, la communauté réserve des réponses identiques mais adaptées à chaque type de menace.</p> 
+                            </div> 
+                        </div> 
+                        <div class="col d-flex align-items-start"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-tools" viewBox="0 0 16 16">
+                                <path d="M1 0 0 1l2.2 3.081a1 1 0 0 0 .815.419h.07a1 1 0 0 1 .708.293l2.675 2.675-2.617 2.654A3.003 3.003 0 0 0 0 13a3 3 0 1 0 5.878-.851l2.654-2.617.968.968-.305.914a1 1 0 0 0 .242 1.023l3.27 3.27a.997.997 0 0 0 1.414 0l1.586-1.586a.997.997 0 0 0 0-1.414l-3.27-3.27a1 1 0 0 0-1.023-.242L10.5 9.5l-.96-.96 2.68-2.643A3.005 3.005 0 0 0 16 3q0-.405-.102-.777l-2.14 2.141L12 4l-.364-1.757L13.777.102a3 3 0 0 0-3.675 3.68L7.462 6.46 4.793 3.793a1 1 0 0 1-.293-.707v-.071a1 1 0 0 0-.419-.814zm9.646 10.646a.5.5 0 0 1 .708 0l2.914 2.915a.5.5 0 0 1-.707.707l-2.915-2.914a.5.5 0 0 1 0-.708M3 11l.471.242.529.026.287.445.445.287.026.529L5 13l-.242.471-.026.529-.445.287-.287.445-.529.026L3 15l-.471-.242L2 14.732l-.287-.445L1.268 14l-.026-.529L1 13l.242-.471.026-.529.445-.287.287-.445.529-.026z"/>
+                            </svg> 
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Acquisition et entretien des équiepements majeurs</h3> 
+                                <p>Le succès de l'actionn communautaire repose sur des capacités nationales modernes, opérationnelles et à la pointe de la technologie.</p> 
+                            </div> 
+                        </div> 
+                         
+                        <div class="col d-flex align-items-start"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">
+                                <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                            </svg> 
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Surveillance communautaire</h3> 
+                                <p>Par une disposition commune des moyens nationaux de surveillance, l'on aboutit à une meilleure couverture et un contrôle accru de l'espace maritime du golfe de Guinée. </p> 
+                            </div> 
+                        </div> 
+                        <div class="col d-flex align-items-start"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-cash-coin" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M11 15a4 4 0 1 0 0-8 4 4 0 0 0 0 8m5-4a5 5 0 1 1-10 0 5 5 0 0 1 10 0"/>
+                                <path d="M9.438 11.944c.047.596.518 1.06 1.363 1.116v.44h.375v-.443c.875-.061 1.386-.529 1.386-1.207 0-.618-.39-.936-1.09-1.1l-.296-.07v-1.2c.376.043.614.248.671.532h.658c-.047-.575-.54-1.024-1.329-1.073V8.5h-.375v.45c-.747.073-1.255.522-1.255 1.158 0 .562.378.92 1.007 1.066l.248.061v1.272c-.384-.058-.639-.27-.696-.563h-.668zm1.36-1.354c-.369-.085-.569-.26-.569-.522 0-.294.216-.514.572-.578v1.1zm.432.746c.449.104.655.272.655.569 0 .339-.257.571-.709.614v-1.195z"/>
+                                <path d="M1 0a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h4.083q.088-.517.258-1H3a2 2 0 0 0-2-2V3a2 2 0 0 0 2-2h10a2 2 0 0 0 2 2v3.528c.38.34.717.728 1 1.154V1a1 1 0 0 0-1-1z"/>
+                                <path d="M9.998 5.083 10 5a2 2 0 1 0-3.132 1.65 6 6 0 0 1 3.13-1.567"/>
+                            </svg> 
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Financement durable</h3> 
+                                <p>La pérennisation de l'action communautaire est assurée par le financement des Etats membres et soutenue par des partenariats stratégiques.</p> 
+                            </div> 
+                        </div> 
+                        <div class="col d-flex align-items-start"> 
+                            <svg xmlns="http://www.w3.org/2000/svg" width="70" height="30" fill="currentColor" class="bi bi-megaphone-fill" viewBox="0 0 16 16">
+                                <path d="M13 2.5a1.5 1.5 0 0 1 3 0v11a1.5 1.5 0 0 1-3 0zm-1 .724c-2.067.95-4.539 1.481-7 1.656v6.237a25 25 0 0 1 1.088.085c2.053.204 4.038.668 5.912 1.56zm-8 7.841V4.934c-.68.027-1.399.043-2.008.053A2.02 2.02 0 0 0 0 7v2c0 1.106.896 1.996 1.994 2.009l.496.008a64 64 0 0 1 1.51.048m1.39 1.081q.428.032.85.078l.253 1.69a1 1 0 0 1-.983 1.187h-.548a1 1 0 0 1-.916-.599l-1.314-2.48a66 66 0 0 1 1.692.064q.491.026.966.06"/>
+                            </svg> 
+                            <div class="ms-3"> 
+                                <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Conférence maritime</h3> 
+                                <p>Cadre de concertation avec l'ensemble de la communauté maritime, d'évaluation et d'ajustement de l'action communautaire .</p> 
+                            </div> 
+                        </div>  
+                    </div> 
+                </div>
+            </div>           
+        </div>   
+
+        <!-- SIDE PANE CONTENT-->
+
+        <!-- 
+        <div id="side-page-content">
+            <div id="side-news"></div>
+
+            <div id="side-news-letter">
+                <h4 class="title-news-letter">NEWSLETTER</h4>
+                <p class="description-news-letter">Toute l'actu SECMAR de l'Afrique centrale dans votre boîte e-mail</p>
+                <form method="post" action="#">
+                    <input type="email" placeholder="Votre adresse e-mail ici" />
+                    <input type="submit" value="S'abonner" />
+                </form>
+            </div>
+
+            <div id="side-chaine-youtube">
+                <h4><a href="#" target="_blank" class="chaine-youtube-cresmac">Visitez notre chaîne Youtube  <i class="fa fa-external-link"></i> </a></h4>
+                
+                 <iframe width="300" src="https://www.youtube.com/embed?listType=playlist&list=UU2LBqf0BsW6OAA75YRybraw" ></iframe>
+            </div>
+
+            <div id="side-calendrier">
+                <h4>Agenda des activités SECMAR</h4>
+                <iframe src="https://calendar.google.com/calendar/embed?height=250&wkst=2&ctz=Africa%2FLagos&showPrint=0&showTitle=0&showCalendars=0&showTabs=0&src=ZTc5MTQ5MjlhZjhhOTEwYmJlYTUzNjA2MWJlMmUxZmMxYzg1YjM2OWRiNWJlOTE2MzY2ZDg5YzY1OTY5ZDdjNEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZnIuY2cjaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&src=ZnIuY2QjaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23f4511e&color=%230b8043&color=%230b8043" width="300" height="250" frameborder="0" scrolling="yes"></iframe>
+            </div>
+
+            <div id="side-meteo">
+                <h4>Météo de la région avec Windy</h4>
+                <iframe width="300" height="550" src="https://embed.windy.com/embed.html?type=map&location=coordinates&metricRain=mm&metricTemp=°C&metricWind=kt&zoom=5&overlay=wind&product=ecmwf&level=surface&lat=-8.755&lon=12.393&detailLat=-4.819&detailLon=12.393&detail=true" frameborder="0"></iframe>
+            </div>
+        </div> 
+        -->
+    </div>
+    
+
+
+    <div id="partnership">
+        <div class="titre-inst-liees" style="margin-left: 20px;"><h2 style="text-align: left; ">Institutions parties prenantes à la sécurisation du golfe de Guinée</h2></div>
+        <hr style="margin: 0 20px;"/>
+        <div id="partners-logos">
+            <a href="https://www.ceeac-eccas.org" target="_blank"><img src="./assets/Images/ceeac-logo.png" alt="logo CEEAC" height="200" /></a>
+            <a href="#"><img src="./assets/Images/cedeao-logo.png" alt="logo CEDEAO" height="200" /></a>
+            <a href="#"><img src="./assets/Images/cresmao-logo.png" alt="logo CRESMAO" height="200" /></a>
+            <a href="#"><img src="./assets/Images/cgg-logo.jpg" alt="logo CGG" height="200" /></a>
+            <a href="#"><img src="./assets/Images/cic-logo.png" alt="logo CIC" height="200" /></a>
+        </div>
+    </div>
+
+    <div id="main-footer">
+        <div id="footer-title">
+            <div class="footer-title-border-left"></div>
+            <div class="titre-footer"><h1>INFOS PRATIQUES</h1></div>
+            <div class="footer-title-border-right"></div>
+        </div>
+        <div id="footer">
+            <div class="cresmac-logo-footer">
+                <img src="./assets/Images/cresmac_logo.png" alt="CRESMAC logo" />
+            </div>
+        
+            <div id="footer-links">
+                <div><h3>Liens rapides:</h3></div>
+                <div class="footer-links-group">
+                    <div><a href="#">Accueil</a></div>
+                    <div><a href="./public/about.html">À propos</a></div>
+                    <div><a href="./public/publications.html">Publications</a></div>
+                    <div><a href="./public/incidents.html">Incidents</a></div>
+                    <div><a href="./public/documents.html">Documents</a></div>
+                    <div><a href="./public/contacter.html">Contact</a></div> 
+                </div>
+            </div>
+
+            <div id="social-media-footer">
+                <div><h3>Suivez-nous :</h3></div>
+                <div><a href="#"><img src="./assets/Images/facebook-icon-2.png" alt="Facebook" height="25" /></a></div>
+                <div><a href="#"><img src="./assets/Images/x-icon-2.png" alt="Twitter" height="30" /></a></div>
+                <div><a href="#"><img src="./assets/Images/linkedin-icon.png" alt="LinkedIn" height="40" /></a></div>
+            </div>
+        </div>
+        
+        
+    </div>
+    <div id="copy-rights">
+        <div>Copyright &copy; 2026 CRESMAC. Tous droits réservés.</div>
+            <!-- <div><a href="#">Politique de confidentialité</a></div> -->
+            <!-- <div><a href="#">Conditions d'utilisation</a></div> -->
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./index.js" charset="UTF-8"></script>
+</body>
+</html>
